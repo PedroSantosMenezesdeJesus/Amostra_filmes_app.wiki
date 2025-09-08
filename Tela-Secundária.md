@@ -1,4 +1,4 @@
- A tela secundária aparece após clicar no card da tela inicial e ela mostra as informações sobre o filme clicado, essas informações são:
+ A tela secundária aparece após clicar no card da tela inicial e ela tem uma scrollbar para descer pelas informações e mostra as informações sobre o filme clicado, essas informações são:
 
 - Nome
 - Data de lançamento
