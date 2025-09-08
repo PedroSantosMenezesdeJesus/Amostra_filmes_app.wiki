@@ -2,3 +2,5 @@
 
 [tela secondaria](https://github.com/PedroSantosMenezesdeJesus/Amostra_filmes_app/wiki/Tela-Secondaria)
 
+[tela exterior](https://github.com/PedroSantosMenezesdeJesus/Amostra_filmes_app/wiki/telas-exteriores)
+
