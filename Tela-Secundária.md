@@ -24,3 +24,7 @@
 
 
 <img width="657" height="883" alt="image" src="https://github.com/user-attachments/assets/2747424c-cb74-44a1-b86f-4fe393dc3487" />
+
+### Widgets:
+
+Os widgets presentes nessa tela são os texto que mostram as informações sobre os filmes como nas imagens acima, temos imagens que aparecem após os textos organizadas no centro da página e botões que levam o usuário para as páginas de trailers e filmes originais.
