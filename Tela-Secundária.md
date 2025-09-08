@@ -1,5 +1,24 @@
-tela secondaria
+ A tela secundária aparece após clicar no card da tela inicial e ela mostra as informações sobre o filme clicado, essas informações são:
 
+- Nome
+- Data de lançamento
+- Empresa/Produtora
+- Genero
+- Atores
+- Sinopse
+- Imagens do filme
+
+ Ao final da página temos dois botões que possuem suas funções:
+
+#### Botão Link:
+
+ Esse botão leva o usuário para uma página para assistir o filme na plataforma que se encontra disponível.
+
+#### Botão trailer:
+
+ Esse botão leva o usuário para o vídeo do trailer do respectivo filme no youtube.
+
+ As imagens abaixo mostram os conteúdos citados acima:
 
 <img width="662" height="963" alt="image" src="https://github.com/user-attachments/assets/aa70c6a0-98fd-47d2-b698-8cd3703698d7" />
 
