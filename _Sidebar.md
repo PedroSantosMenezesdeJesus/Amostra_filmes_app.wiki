@@ -1,6 +1,8 @@
-[tela inicial](https://github.com/PedroSantosMenezesdeJesus/Amostra_filmes_app/wiki/Tela-Home)
+[Home](https://github.com/PedroSantosMenezesdeJesus/Amostra_filmes_app/wiki)
 
-[tela secundária](https://github.com/PedroSantosMenezesdeJesus/Amostra_filmes_app/wiki/Tela-Secund%C3%A1ria)
+[Tela inicial](https://github.com/PedroSantosMenezesdeJesus/Amostra_filmes_app/wiki/Tela-Home)
 
-[tela exterior](https://github.com/PedroSantosMenezesdeJesus/Amostra_filmes_app/wiki/telas-exteriores)
+[Tela secundária](https://github.com/PedroSantosMenezesdeJesus/Amostra_filmes_app/wiki/Tela-Secund%C3%A1ria)
+
+[Tela exterior](https://github.com/PedroSantosMenezesdeJesus/Amostra_filmes_app/wiki/telas-exteriores)
 
