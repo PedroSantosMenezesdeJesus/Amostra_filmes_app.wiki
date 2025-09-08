@@ -9,3 +9,7 @@
  Segue a imagem de exemplo:
 
 <img width="653" height="960" alt="image" src="https://github.com/user-attachments/assets/87e06fa6-14fd-4c2f-a0e1-032875b153b8" />
+
+### Widgets:
+
+Como widgets estamos usando os textos que mostram as principais informações sobre os filmes, os cards que são clicáveis para passar para outras telas e as imagens que aparecem nos ícones dentro dos cards.
