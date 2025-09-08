@@ -28,3 +28,7 @@
 ### Widgets:
 
 Os widgets presentes nessa tela são os texto que mostram as informações sobre os filmes como nas imagens acima, temos imagens que aparecem após os textos organizadas no centro da página e botões que levam o usuário para as páginas de trailers e filmes originais.
+
+### Classes, atributos e métodos
+
+Temos o app bar o background roxo, e o titulo centralizado. Temos as funções de launchUrl e trailerUrl que servem para usar os links que estão no json e levar para uma pagina externa. Temos o Scaffold que usa o appbar e o center, o center que leva para um scollbar que guarda um listView.Builder,que retorna um container que leva a um collum onde tem todos os textos e imagens da segunda tela, além dos elevate buttons que usam o launchUrl e o trailerUrl.
