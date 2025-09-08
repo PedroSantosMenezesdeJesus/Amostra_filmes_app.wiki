@@ -9,3 +9,5 @@ O aplicativo mostra os filmes usados no projeto para a mostra cultural da Etec p
 [Tela secundária](https://github.com/PedroSantosMenezesdeJesus/Amostra_filmes_app/wiki/Tela-Secund%C3%A1ria)
 
 [Tela exterior](https://github.com/PedroSantosMenezesdeJesus/Amostra_filmes_app/wiki/Tela-exterior)
+
+[Diagrama de Classes](https://github.com/PedroSantosMenezesdeJesus/Amostra_filmes_app/wiki/Diagrama)
