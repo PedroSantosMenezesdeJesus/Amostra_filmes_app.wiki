@@ -16,5 +16,4 @@ Como widgets estamos usando os textos que mostram as principais informações so
 
 ### Classes, atributos e métodos
 
-Temos o app bar com o background roxo, e o titulo centralizado e uma lista vazia, usamos a função readJson para transferir as informações do arquivo Json para a lista.<p></p>
-Temos o center e o collum dentro um ListView.Builder que cria uma lista usando a lista anterior como base, e retorna um Card que usa um ListTile para mostrar as informações e caso aperte no card ativa um Navigator que leva para a segunda tela
+Temos o app bar com o background roxo, e o titulo centralizado e uma lista vazia, usamos a função readJson para transferir as informações do arquivo Json para a lista, o center e o collum dentro um ListView.Builder que cria uma lista usando a lista anterior como base, e retorna um Card que usa um ListTile para mostrar as informações e caso aperte no card ativa um Navigator que leva para a segunda tela
