@@ -6,5 +6,5 @@
 
 [Tela exterior](https://github.com/PedroSantosMenezesdeJesus/Amostra_filmes_app/wiki/Tela-exterior)
 
-[Diagrama de Classes](https://github.com/PedroSantosMenezesdeJesus/Amostra_filmes_app/wiki/Diagrama)
+[Diagrama de Classes](https://github.com/PedroSantosMenezesdeJesus/Amostra_filmes_app/wiki/Diagrama-de-Classes)
 
